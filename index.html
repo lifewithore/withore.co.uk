@@ -739,10 +739,37 @@
       transform: translateY(-1px);
     }
 
+    .contact-btns {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .whatsapp-contact,
+    .whatsapp-contact:hover { background: #0F6B4F; }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 1.25rem; bottom: 1.25rem;
+      z-index: 90;
+      background: #0F6B4F;
+      color: #fff;
+      padding: 0.85rem 1.25rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      line-height: 1.2;
+      box-shadow: 0 4px 18px rgba(61,43,26,0.3);
+    }
+
+    .whatsapp-float:hover { background: #0A543D; }
+
     /* FOOTER */
     footer {
       background: var(--text-dark);
-      padding: 3rem 2rem;
+      padding: 3rem 2rem 5.5rem;
       text-align: center;
     }
 
@@ -1066,9 +1093,14 @@
       <span class="section-eyebrow">Get Started</span>
       <h2 class="section-title">Ready to land your next role?</h2>
       <p class="section-sub">Get in touch and let's get your application sorted. Most packages are turned around within 48–72 hours.</p>
-      <a href="mailto:lifewithore@gmail.com" class="email-contact">
-        ✉️ lifewithore@gmail.com
-      </a>
+      <div class="contact-btns">
+        <a href="https://wa.me/447847137952?text=Hi%20Ore%2C%20I%20found%20you%20on%20your%20website%20and%20I%27d%20like%20some%20help%20with%20my%20application." target="_blank" rel="noopener" class="email-contact whatsapp-contact">
+          💬 Message me on WhatsApp
+        </a>
+        <a href="mailto:lifewithore@gmail.com" class="email-contact">
+          ✉️ lifewithore@gmail.com
+        </a>
+      </div>
     </div>
   </section>
 
@@ -1084,6 +1116,9 @@
     </ul>
     <p class="footer-copy">© 2026 LifewithOre Career Services · UK · withore.co.uk</p>
   </footer>
+
+  <!-- WHATSAPP -->
+  <a href="https://wa.me/447847137952?text=Hi%20Ore%2C%20I%20found%20you%20on%20your%20website%20and%20I%27d%20like%20some%20help%20with%20my%20application." target="_blank" rel="noopener" class="whatsapp-float">💬 WhatsApp me</a>
 
 </body>
 </html>
